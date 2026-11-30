@@ -1,6 +1,6 @@
 # Did You Mean API - Dart/Flutter Client
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_didyoumean.svg)](https://pub.dev/packages/apiverve_didyoumean)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_didyoumean: ^1.2.6
+  apiverve_didyoumean: ^1.2.7
 ```
 
 Then run:
@@ -34,7 +34,7 @@ void main() async {
 
   try {
     final response = await client.execute({
-      'query': 'what weather today is'
+      'query': 'recieve teh pakage'
     });
 
     print('Status: ${response.status}');
@@ -52,11 +52,11 @@ void main() async {
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }
