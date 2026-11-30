@@ -1,6 +1,6 @@
 # Did You Mean API
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/didyoumean.svg)](https://www.npmjs.com/package/@apiverve/didyoumean)
 
@@ -57,7 +57,7 @@ Using the API is simple. All you have to do is make a request. The API will retu
 
 ```javascript
 var query = {
-  query: "what weather today is"
+  query: "recieve teh pakage"
 };
 
 api.execute(query, function (error, data) {
@@ -77,7 +77,7 @@ You can also use promises to make requests. The API returns a promise that you c
 
 ```javascript
 var query = {
-  query: "what weather today is"
+  query: "recieve teh pakage"
 };
 
 api.execute(query)
@@ -98,7 +98,7 @@ You can also use async/await to make requests. The API returns a promise that yo
 ```javascript
 async function makeRequest() {
     var query = {
-  query: "what weather today is"
+  query: "recieve teh pakage"
 };
 
     try {
@@ -119,11 +119,11 @@ async function makeRequest() {
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }

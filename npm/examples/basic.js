@@ -15,7 +15,7 @@ const api = new didyoumeanAPI({
 
 // Example query
 var query = {
-  query: "what weather today is"
+  query: "recieve teh pakage"
 };
 
 // Make the API request using callback
