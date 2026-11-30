@@ -1,6 +1,6 @@
 # [Did You Mean API](https://apiverve.com/marketplace/didyoumean?utm_source&#x3D;github&amp;utm_medium&#x3D;referral&amp;utm_content&#x3D;readme)
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 The Did You Mean API provides a simple, reliable way to integrate did you mean functionality into your applications. Built for developers who need production-ready did you mean capabilities without the complexity of building from scratch.
 
@@ -31,7 +31,7 @@ The Did You Mean API provides a simple, reliable way to integrate did you mean f
 async function callDidYouMeanAPI() {
     try {
         const params = new URLSearchParams({
-            query: 'what weather today is'
+            query: 'recieve teh pakage'
         });
 
         const response = await fetch(`https://api.apiverve.com/v1/didyoumean?${params}`, {
@@ -54,7 +54,7 @@ callDidYouMeanAPI();
 ### Using cURL
 
 ```bash
-curl -X GET "https://api.apiverve.com/v1/didyoumean?query=what%20weather%20today%20is" \
+curl -X GET "https://api.apiverve.com/v1/didyoumean?query=recieve%20teh%20pakage" \
   -H "x-api-key: YOUR_API_KEY_HERE"
 ```
 
@@ -211,11 +211,11 @@ A real response from the Did You Mean API:
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }

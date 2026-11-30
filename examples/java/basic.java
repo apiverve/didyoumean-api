@@ -14,7 +14,7 @@ public class BasicExample {
         try {
             // Query parameters
             Map&lt;String, Object&gt; parameters &#x3D; new HashMap&lt;&gt;();
-        parameters.put(&quot;query&quot;, &quot;what weather today is&quot;);
+        parameters.put(&quot;query&quot;, &quot;recieve teh pakage&quot;);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

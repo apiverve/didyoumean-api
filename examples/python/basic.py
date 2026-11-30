@@ -18,7 +18,7 @@ def call_didyoumean_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;query&#x27;: &#x27;what weather today is&#x27;}
+        params &#x3D; {&#x27;query&#x27;: &#x27;recieve teh pakage&#x27;}
 
         headers = {
             'x-api-key': API_KEY

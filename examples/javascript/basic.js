@@ -15,7 +15,7 @@ async function callDidYouMeanAPI() {
   try {
     // Query parameters
     const params &#x3D; new URLSearchParams({
-            query: &#x27;what weather today is&#x27;
+            query: &#x27;recieve teh pakage&#x27;
         });
 
     const response = await fetch(`${API_URL}?${params}`, {
