@@ -1,6 +1,6 @@
 # Did You Mean API - Ruby Gem
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 ## Installation
 
@@ -35,7 +35,7 @@ require 'apiverve_didyoumean'
 client = APIVerve::Didyoumean::Client.new(api_key: "YOUR_API_KEY")
 
 # Make a request
-response = client.execute({ query: "what weather today is" })
+response = client.execute({ query: "recieve teh pakage" })
 
 # Print the response
 puts response
@@ -46,7 +46,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ query: "what weather today is" })
+  response = client.execute({ query: "recieve teh pakage" })
   puts response["data"]
 rescue APIVerve::Didyoumean::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
@@ -73,11 +73,11 @@ client = APIVerve::Didyoumean::Client.new(
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }

@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Didyoumean::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ query: "what weather today is" })
+    #   response = client.execute({ query: "recieve teh pakage" })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/didyoumean?utm_source=ruby&utm_medium=referral&utm_content=readme
