@@ -1,6 +1,6 @@
 # Did You Mean API - PHP Package
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 ## Installation
 
@@ -27,7 +27,7 @@ use APIVerve\Didyoumean\Client;
 $client = new Client('YOUR_API_KEY');
 
 // Make a request
-$response = $client->execute(['query' => 'what weather today is']);
+$response = $client->execute(['query' => 'recieve teh pakage']);
 
 // Print the response
 print_r($response);
@@ -42,7 +42,7 @@ use APIVerve\Didyoumean\Exceptions\APIException;
 use APIVerve\Didyoumean\Exceptions\ValidationException;
 
 try {
-    $response = $client->execute(['query' => 'what weather today is']);
+    $response = $client->execute(['query' => 'recieve teh pakage']);
     print_r($response['data']);
 } catch (ValidationException $e) {
     echo "Validation error: " . implode(', ', $e->getErrors());
@@ -69,11 +69,11 @@ $client = new Client(
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }

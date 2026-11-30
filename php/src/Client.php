@@ -15,7 +15,7 @@ use APIVerve\Didyoumean\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['query' => 'what weather today is']);
+ * $response = $client->execute(['query' => 'recieve teh pakage']);
  * print_r($response);
  * ```
  *
