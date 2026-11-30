@@ -1,7 +1,7 @@
 Did You Mean API
 ============
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.DidYouMean.svg)](https://www.nuget.org/packages/APIVerve.API.DidYouMean)
@@ -60,7 +60,7 @@ class Program
         var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new DidYouMeanQueryOptions {
-            Query = "what weather today is"
+            Query = "recieve teh pakage"
         };
 
         // Make the API call
@@ -124,7 +124,7 @@ public class Example
         var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new DidYouMeanQueryOptions {
-            Query = "what weather today is"
+            Query = "recieve teh pakage"
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -156,7 +156,7 @@ public class Example
         var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new DidYouMeanQueryOptions {
-            Query = "what weather today is"
+            Query = "recieve teh pakage"
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -193,7 +193,7 @@ public class Example
         var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]");
 
         var queryOptions = new DidYouMeanQueryOptions {
-            Query = "what weather today is"
+            Query = "recieve teh pakage"
         };
 
         try
@@ -249,7 +249,7 @@ public class Example
         apiClient.SetRetryDelay(2000);     // Wait 2 seconds between retries
 
         var queryOptions = new DidYouMeanQueryOptions {
-            Query = "what weather today is"
+            Query = "recieve teh pakage"
         };
 
         try
@@ -290,7 +290,7 @@ apiClient.AddCustomHeader("X-Custom-Header", "custom-value");
 apiClient.AddCustomHeader("X-Request-ID", Guid.NewGuid().ToString());
 
 var queryOptions = new DidYouMeanQueryOptions {
-    Query = "what weather today is"
+    Query = "recieve teh pakage"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -316,7 +316,7 @@ apiClient.SetLogger(message =>
 });
 
 var queryOptions = new DidYouMeanQueryOptions {
-    Query = "what weather today is"
+    Query = "recieve teh pakage"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -334,7 +334,7 @@ apiClient.SetMaxRetries(3);           // Retry up to 3 times (default: 0, max: 3
 apiClient.SetRetryDelay(1500);        // Wait 1.5 seconds between retries (default: 1000ms)
 
 var queryOptions = new DidYouMeanQueryOptions {
-    Query = "what weather today is"
+    Query = "recieve teh pakage"
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -346,7 +346,7 @@ The API client implements `IDisposable` for proper resource cleanup:
 
 ```csharp
 var queryOptions = new DidYouMeanQueryOptions {
-    Query = "what weather today is"
+    Query = "recieve teh pakage"
 };
 
 using (var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]"))
@@ -366,11 +366,11 @@ using (var apiClient = new DidYouMeanAPIClient("[YOUR_API_KEY]"))
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }
