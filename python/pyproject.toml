@@ -1,10 +1,10 @@
 [project]
 name = "apiverve-didyoumean"
-version = "1.2.6"
+version = "1.2.7"
 authors = [
   { name="APIVerve", email="hello@apiverve.com" },
 ]
-description = "Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions."
+description = "Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself."
 keywords = ["did you mean api", "spelling correction", "search typo correction", "misspelled search query", "query spelling suggestions"]
 readme = "README.md"
 requires-python = ">=3.9"

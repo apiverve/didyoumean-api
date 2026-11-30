@@ -1,7 +1,7 @@
 Did You Mean API
 ============
 
-Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text string to receive the original query along with a list of alternate spelling suggestions.
+Did You Mean suggests spelling corrections for misspelled search queries and phrases. Pass any text to receive the corrected query first, then up to two close alternatives; a correctly spelled query comes back as itself.
 
 
 [![PyPI version](https://img.shields.io/pypi/v/apiverve-didyoumean.svg)](https://pypi.org/project/apiverve-didyoumean/)
@@ -43,7 +43,7 @@ from apiverve_didyoumean.apiClient import DidyoumeanAPIClient
 # Initialize the client with your APIVerve API key
 api = DidyoumeanAPIClient("[YOUR_API_KEY]")
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 try:
     # Make the API call
@@ -81,7 +81,7 @@ Using the API client, you can perform requests to the API.
 ###### Define Query
 
 ```python
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 ```
 
 ###### Simple Request
@@ -101,11 +101,11 @@ print(result)
   "status": "ok",
   "error": null,
   "data": {
-    "query": "what weather today is",
+    "query": "recieve teh pakage",
     "didYouMean": [
-      "what is the weather today",
-      "what's the weather like today",
-      "what will be the weather today"
+      "receive the package",
+      "relieve the package",
+      "receive the packages"
     ]
   }
 }
@@ -124,7 +124,7 @@ from apiverve_didyoumean.apiClient import DidyoumeanAPIClient, DidyoumeanAPIClie
 
 api = DidyoumeanAPIClient("[YOUR_API_KEY]")
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 try:
     result = api.execute(query)
@@ -145,7 +145,7 @@ from apiverve_didyoumean.apiClient import DidyoumeanAPIClient, DidyoumeanAPIClie
 
 api = DidyoumeanAPIClient("[YOUR_API_KEY]")
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 try:
     result = api.execute(query)
@@ -179,7 +179,7 @@ The client supports the context manager protocol for automatic resource cleanup:
 ```python
 from apiverve_didyoumean.apiClient import DidyoumeanAPIClient, DidyoumeanAPIClientError
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 # Using context manager ensures proper cleanup
 with DidyoumeanAPIClient("[YOUR_API_KEY]") as api:
@@ -205,7 +205,7 @@ from apiverve_didyoumean.apiClient import DidyoumeanAPIClient
 # Enable debug mode
 api = DidyoumeanAPIClient("[YOUR_API_KEY]", debug=True)
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 # Debug information will be printed to console
 result = api.execute(query)
@@ -220,7 +220,7 @@ from apiverve_didyoumean.apiClient import DidyoumeanAPIClient
 
 api = DidyoumeanAPIClient("[YOUR_API_KEY]")
 
-query = { "query": "what weather today is" }
+query = { "query": "recieve teh pakage" }
 
 try:
     result = api.execute(query)
